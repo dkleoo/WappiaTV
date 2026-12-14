@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://yourdomain/WappiaTV" version="1.1.6" viewmodes="maximized">
+
+   <name>WappiaTV</name>
+   <icon src="icon.png"></icon>
+   <content src="index.html"></content>
+
+   <!-- Sin esta declaración Tizen bloquea todas las peticiones de red
+        (login, feed y medios). El Web Runtime solo permite conexiones
+        a los orígenes declarados aquí. -->
+   <access origin="*" subdomains="true"></access>
+
+   <feature name="http://tizen.org/feature/screen.size.all"></feature>
+   <feature name="http://tizen.org/feature/network.internet"></feature>
+
+   <!-- Permisos -->
+   <tizen:privilege name="http://tizen.org/privilege/internet" />
+   <tizen:privilege name="http://tizen.org/privilege/power" />
+
+   <!-- Pantalla siempre encendida, sin menú contextual, sin rotación -->
+   <tizen:setting screen-orientation="landscape"
+                  context-menu="disable"
+                  background-support="disable"
+                  encryption="disable"
+                  install-location="auto"
+                  hwkey-event="enable" />
+
+   <tizen:application id="smTbMgyYxE.WappiaTV" package="smTbMgyYxE" required_version="6.0"></tizen:application>
+   <tizen:profile name="tizen"></tizen:profile>
+
+</widget>

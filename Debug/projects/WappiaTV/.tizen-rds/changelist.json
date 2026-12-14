@@ -1,0 +1,75 @@
+{
+  "projectDir": "/Users/dev15/Desktop/proyecto/WappiaTV",
+  "deploys": {
+    "next": [
+      {
+        "path": "Debug/projects/WappiaTV/config.xml",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/css/style.css",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/icon.png",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/images/tizen_32.png",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/index.html",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/api.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/app.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/cache.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/config.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/main.js",
+        "type": "delete"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/mock.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/player.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/store.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/ui.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/js/utils.js",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/README.md",
+        "type": "add"
+      },
+      {
+        "path": "Debug/projects/WappiaTV/fonts/roboto.woff2",
+        "type": "add"
+      }
+    ]
+  }
+}

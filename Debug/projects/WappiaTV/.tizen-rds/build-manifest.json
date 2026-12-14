@@ -1,0 +1,105 @@
+{
+  "projectDir": "/Users/dev15/Desktop/proyecto/WappiaTV",
+  "timestamp": "2026-12-13T21:13:25.642Z",
+  "hashAlgorithm": "xxh3-128",
+  "input": {
+    "index.html": {
+      "hash": "b3729f84d3c7eea94e0e4b3ebfef7cff"
+    },
+    "css/style.css": {
+      "hash": "f4788c77e9dd55339b00f03ff16a5119"
+    },
+    "js/config.js": {
+      "hash": "bac4aacc00ffd1556d523b526899ac69"
+    },
+    "js/utils.js": {
+      "hash": "ad2a19364fb7f036a716844b800af8bc"
+    },
+    "js/store.js": {
+      "hash": "6f2ceca7a6e5d29dbd7993d6f18314d4"
+    },
+    "js/api.js": {
+      "hash": "9bdbbf0e07ebd07735f97fad9f8aeb57"
+    },
+    "js/cache.js": {
+      "hash": "67aa562ce1acc62486643b91028a3bd5"
+    },
+    "js/mock.js": {
+      "hash": "6771a0a6a1f5cb9181ac7d1d9c9d3939"
+    },
+    "js/player.js": {
+      "hash": "1ce823d36679dfa545a10ae42db5d316"
+    },
+    "js/ui.js": {
+      "hash": "a88f80ed6872fe26f0cf0c4502ab316f"
+    },
+    "js/app.js": {
+      "hash": "53e3e3552388fc39f0700ce0e270f088"
+    },
+    "config.xml": {
+      "hash": "f2956591869bcc87a66fa3ec3b2c27de"
+    },
+    "icon.png": {
+      "hash": "45681a8512eaac8be493aab15bf038c3"
+    },
+    "images/tizen_32.png": {
+      "hash": "7dac72c338dae18c40be065718a52b20"
+    },
+    "README.md": {
+      "hash": "bbecd44d69395ae66ff7e5f0dce294fc"
+    },
+    "fonts/roboto.woff2": {
+      "hash": "3f9bdf373dec7b07bb5d08bc0806701c"
+    }
+  },
+  "output": {
+    "Debug/projects/WappiaTV/config.xml": {
+      "hash": "f2956591869bcc87a66fa3ec3b2c27de"
+    },
+    "Debug/projects/WappiaTV/css/style.css": {
+      "hash": "f4788c77e9dd55339b00f03ff16a5119"
+    },
+    "Debug/projects/WappiaTV/icon.png": {
+      "hash": "45681a8512eaac8be493aab15bf038c3"
+    },
+    "Debug/projects/WappiaTV/images/tizen_32.png": {
+      "hash": "7dac72c338dae18c40be065718a52b20"
+    },
+    "Debug/projects/WappiaTV/index.html": {
+      "hash": "b3729f84d3c7eea94e0e4b3ebfef7cff"
+    },
+    "Debug/projects/WappiaTV/js/api.js": {
+      "hash": "9bdbbf0e07ebd07735f97fad9f8aeb57"
+    },
+    "Debug/projects/WappiaTV/js/app.js": {
+      "hash": "53e3e3552388fc39f0700ce0e270f088"
+    },
+    "Debug/projects/WappiaTV/js/cache.js": {
+      "hash": "67aa562ce1acc62486643b91028a3bd5"
+    },
+    "Debug/projects/WappiaTV/js/config.js": {
+      "hash": "bac4aacc00ffd1556d523b526899ac69"
+    },
+    "Debug/projects/WappiaTV/js/mock.js": {
+      "hash": "6771a0a6a1f5cb9181ac7d1d9c9d3939"
+    },
+    "Debug/projects/WappiaTV/js/player.js": {
+      "hash": "1ce823d36679dfa545a10ae42db5d316"
+    },
+    "Debug/projects/WappiaTV/js/store.js": {
+      "hash": "6f2ceca7a6e5d29dbd7993d6f18314d4"
+    },
+    "Debug/projects/WappiaTV/js/ui.js": {
+      "hash": "a88f80ed6872fe26f0cf0c4502ab316f"
+    },
+    "Debug/projects/WappiaTV/js/utils.js": {
+      "hash": "ad2a19364fb7f036a716844b800af8bc"
+    },
+    "Debug/projects/WappiaTV/README.md": {
+      "hash": "bbecd44d69395ae66ff7e5f0dce294fc"
+    },
+    "Debug/projects/WappiaTV/fonts/roboto.woff2": {
+      "hash": "3f9bdf373dec7b07bb5d08bc0806701c"
+    }
+  }
+}
